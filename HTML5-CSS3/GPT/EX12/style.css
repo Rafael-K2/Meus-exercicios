@@ -1,0 +1,115 @@
+body{ 
+    background-color: #211A16;
+    color: #faf7f0;
+    font-family: Arial
+}
+header.cabecalho{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #59402F;
+    font-size: 20px;
+    padding: 40px;
+    border: 10px solid #B58A60;
+    margin: 10px;
+}
+div.logo{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+nav.navegacao{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+a.botao{
+    display: flex;
+    padding: 20px;
+}
+section.inicio{
+    text-align: center;
+    font-size: 20px;
+    background-color: #59402F;
+    padding: 100px;
+    border: 10px solid #B58A60;
+    border-radius: 20px;
+    margin: 10px;
+}
+section.diferencial{
+    display: flex;
+    background-color: #59402F;
+    flex-direction: column;
+    text-align: center;
+    font-size: 20px;
+    justify-content: center;
+    padding: 10px;
+    border: 10px solid #B58A60;
+    border-radius: 20px;
+    margin: 10px;
+}
+section.cardapio{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    background-color: #59402F;
+    text-align: center;
+    margin: 10px;
+    padding: 10px;
+    border: 10px solid #B58A60;
+    border-radius: 20px;
+    gap: 10px;
+}
+div.produto{
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+    font-size: 17px;
+    color: #59402F;
+    background-color: #E9DDC9;
+    border: 10px solid #B58A60;
+}
+div.produto img{
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+    height: auto;
+}
+section.sobre{
+    display: flex;
+    flex-direction: row;
+    background-color: #59402F;
+    padding: 10px;
+    margin: 10px;
+    border: 10px solid #B58A60;
+    border-radius: 10px;
+    justify-content: space-between;
+    align-items: center;
+}
+section.contato{
+    display: flex;
+    flex-direction: row;
+    background-color: #59402F;
+    border: 10px solid #B58A60;
+    padding: 10px;
+    margin: 10px;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+}
+footer.rodape{
+    display: flex;
+    flex-direction: row;
+    background-color: #59402F;
+    border: 10px solid #B58A60;
+    justify-content: space-between;
+    text-align: center;
+    margin: 10px;
+    padding: 10px;
+}
+footer.rodape nav{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
